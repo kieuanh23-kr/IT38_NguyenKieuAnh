@@ -1,0 +1,33 @@
+﻿@{
+    ViewData["Title"] = "Student List";
+}
+@model List<StudentViewModel>
+
+<h2>DANH SÁCH SINH VIÊN</h2>
+
+<a href="#" onclick="alert('Tính năng THÊM MỚI tiết chưa triển khai'); return false;">Thêm mới</a>
+
+<table class="table">
+    <tr>
+        <th>Mã sinh viên</th>
+        <th>Họ và tên</th>
+        <th>Giới tính</th>
+        <th>Email</th>
+        <th>GPA</th>
+        <th>Xếp loại</th>
+        <th>Năm sinh</th>
+    </tr>
+
+    @foreach (var student in Model)
+    {
+        <tr>
+            <td><a href="#" onclick="alert('Tính năng XEM CHI TIẾT chưa triển khai'); return false;">@student.StudentId</a></td>
+            <td>@student.StudentName</td>
+            <td>@student.StudentGender</td>
+            <td>@student.StudentEmail</td>
+            <td>@student.StudentGPA</td>
+            <td style="color:@student.StudentRankColor">@student.StudentRank</td>
+            <td>@student.StudentBirthYear</td>
+        </tr>
+    }
+</table>
